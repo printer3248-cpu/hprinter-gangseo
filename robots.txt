@@ -30,4 +30,4 @@ Allow: /
 
 Sitemap: https://gangseo.hprinter.co.kr/sitemap.xml
 
-#DaumWebMasterTool:cdf215fcd19d7d79006396128d9a855ece5d9753c6e1b5820f2000ddf9cae1e2:tFsbpNcZkEJRqRenoF3lVg==
+#DaumWebMasterTool:35d0a74ee05606d1e430c087a1bccbc5dea39858a2a22a6f8c9513e1cfb4de6e:tFsbpNcZkEJRqRenoF3lVg==
